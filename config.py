@@ -9,6 +9,10 @@ class Settings(BaseSettings):
     DB_POOL_SIZE: int = 20
     DB_MAX_OVERFLOW: int = 50
 
+    REDIS_URL: str = "redis://localhost:6379"
+    REDIS_DB: int = 0
+    REDIS_SHORT_TTL: int = 3600
+
     class Config:
         env_file = ".env"
 
